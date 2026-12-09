@@ -1,0 +1,18 @@
+{
+ "tag": "T_XGBR",
+ "family": "XGBR",
+ "best_params": {
+  "n_estimators": 827,
+  "learning_rate": 0.08804116281732707,
+  "max_depth": 8,
+  "min_child_weight": 12,
+  "subsample": 0.9244968905926672,
+  "colsample_bytree": 0.45724194351796876,
+  "reg_alpha": 0.012261267483283336,
+  "reg_lambda": 0.47993871508816544
+ },
+ "best_value": 0.5186831276455852,
+ "n_trials": 100,
+ "seconds": 60.4,
+ "fingerprint": "6ce9109ee78faf7a4ce227697ad4c505"
+}

@@ -1,0 +1,82 @@
+{
+ "C": {
+  "XGBR": {
+   "stage": "C",
+   "family": "XGBR",
+   "params": {
+    "n_estimators": 363,
+    "learning_rate": 0.0688575403423701,
+    "max_depth": 4,
+    "min_child_weight": 3,
+    "subsample": 0.7350694697603276,
+    "colsample_bytree": 0.28483780953999827,
+    "reg_alpha": 0.3712878335940832,
+    "reg_lambda": 0.2130698993229616
+   },
+   "r2_train": 0.9996863441459097,
+   "r2_test": 0.3852923070720926,
+   "r2_cv": 0.5390222113854738,
+   "mae_cv": 266.2713235237556,
+   "r2_cv_log": 0.774994473929375,
+   "r2_cv5_classic": 0.6692021727561951,
+   "r2_test_log": 0.6650282108419442,
+   "n_clipped_train_test": 0,
+   "target_mode": "plain",
+   "mae_train": 7.204442702616966,
+   "mae_test": 597.0009930610657,
+   "gap_train_cv": 0.46066413276043594,
+   "gap_train_test": 0.6143940370738171
+  },
+  "GBR": {
+   "stage": "C",
+   "family": "GBR",
+   "params": {
+    "loss": "huber",
+    "alpha": 0.6807299755058016,
+    "n_estimators": 547,
+    "learning_rate": 0.02785623742155635,
+    "max_depth": 2,
+    "min_samples_leaf": 1,
+    "subsample": 0.6990129712815718
+   },
+   "r2_train": 0.9029300042373782,
+   "r2_test": 0.4933596956522649,
+   "r2_cv": 0.5929355626634422,
+   "mae_cv": 235.99654161372493,
+   "r2_cv_log": 0.7936935358758628,
+   "r2_cv5_classic": 0.7380349604869685,
+   "r2_test_log": 0.6715639354293754,
+   "n_clipped_train_test": 0,
+   "target_mode": "plain",
+   "mae_train": 63.34268150099446,
+   "mae_test": 520.2874838202008,
+   "gap_train_cv": 0.3099944415739361,
+   "gap_train_test": 0.40957030858511334
+  },
+  "RF": {
+   "stage": "C",
+   "family": "RF",
+   "params": {
+    "n_estimators": 188,
+    "max_depth": null,
+    "min_samples_leaf": 2,
+    "min_samples_split": 4,
+    "max_features": "sqrt",
+    "bootstrap": true
+   },
+   "r2_train": 0.8515436503657956,
+   "r2_test": 0.5261723411218834,
+   "r2_cv": 0.5208619765974369,
+   "mae_cv": 282.7333078655803,
+   "r2_cv_log": 0.7757125803841997,
+   "r2_cv5_classic": 0.63098983191248,
+   "r2_test_log": 0.7020999845068493,
+   "n_clipped_train_test": 0,
+   "target_mode": "plain",
+   "mae_train": 146.1603483055013,
+   "mae_test": 549.4197684440132,
+   "gap_train_cv": 0.33068167376835866,
+   "gap_train_test": 0.3253713092439122
+  }
+ }
+}

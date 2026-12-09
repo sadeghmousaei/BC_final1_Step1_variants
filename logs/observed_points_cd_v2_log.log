@@ -1,0 +1,12 @@
+[cd_v2/run_plain] BEST chain, all curves
+split        model  curves  median_R2  median_MAE_C  median_Fit_R2
+train     Gompertz      67      0.822         0.104          0.969
+train DoseResponse      67      0.866         0.076          0.982
+ test     Gompertz      17      0.483         0.153          0.984
+ test DoseResponse      17      0.125         0.142          0.982
+[cd_v2/run_log] BEST chain, all curves
+split        model  curves  median_R2  median_MAE_C  median_Fit_R2
+train     Gompertz      67      0.892         0.081          0.969
+train DoseResponse      67      0.974         0.043          0.982
+ test     Gompertz      17      0.528         0.132          0.984
+ test DoseResponse      17      0.684         0.112          0.982

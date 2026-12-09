@@ -1,0 +1,114 @@
+train/test split: 80 / 20 |  Optuna trials per model: 100 |  models: ['XGBR', 'GBR', 'RF'] |  target variant (Step 2/3): plain
+data file: semifinalcd_filled.xlsx
+samples: 85 | curves: 85
+metal: cd | removed samples: [37, 60, 75] | samples used: 82
+complete curves: 70 | incomplete curves: 12
+train: 56  test: 14
+[C_XGBR] tuning result loaded from tuning/C_XGBR.json  (CV objective 0.5727)
+--- XGBR  (C80,C85,C90,C100)
+train: R2 score for predicting C80,C85,C90,C100 =  1.0
+test : R2 score for predicting C80,C85,C90,C100 =  0.385
+CV   : R2 score for predicting C80,C85,C90,C100 =  0.539   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.669 |  gap train-CV = 0.461
+[C_GBR] tuning result loaded from tuning/C_GBR.json  (CV objective 0.6135)
+--- GBR  (C80,C85,C90,C100)
+train: R2 score for predicting C80,C85,C90,C100 =  0.903
+test : R2 score for predicting C80,C85,C90,C100 =  0.493
+CV   : R2 score for predicting C80,C85,C90,C100 =  0.593   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.738 |  gap train-CV = 0.31
+[C_RF] tuning result loaded from tuning/C_RF.json  (CV objective 0.5626)
+--- RF  (C80,C85,C90,C100)
+train: R2 score for predicting C80,C85,C90,C100 =  0.852
+test : R2 score for predicting C80,C85,C90,C100 =  0.526
+CV   : R2 score for predicting C80,C85,C90,C100 =  0.521   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.631 |  gap train-CV = 0.331
+      r2_train  r2_test  r2_cv  gap_train_cv  r2_cv5_classic  mae_train  mae_test   mae_cv
+XGBR     1.000    0.385  0.539         0.461           0.669      7.204   597.001  266.271
+GBR      0.903    0.493  0.593         0.310           0.738     63.343   520.287  235.997
+RF       0.852    0.526  0.521         0.331           0.631    146.160   549.420  282.733
+
+Model used to complete the incomplete curves (and reported as the Step-1 model): GBR
+Step-1 time order enforced: curves corrected = 4 of 12 | rows: [np.int64(2), np.int64(5), np.int64(10), np.int64(11)]
+datapoint=  0 | no=  1 | dose-response: [  1.688 273.903] | Gompertz: [268.301 218.663]
+datapoint=  1 | no=  2 | dose-response: [   3.866 1885.908] | Gompertz: [ 749.893 1609.155]
+datapoint=  2 | no=  3 | dose-response: [  2.165 582.503] | Gompertz: [411.388 464.211]
+datapoint=  3 | no=  4 | dose-response: [  2.14  690.176] | Gompertz: [507.811 547.794]
+datapoint=  4 | no=  5 | dose-response: [  1.775 842.165] | Gompertz: [799.792 645.289]
+datapoint=  5 | no=  7 | dose-response: [   2.18  1510.678] | Gompertz: [1063.187 1215.686]
+datapoint=  6 | no=  9 | dose-response: [  1.241 497.237] | Gompertz: [858.984 316.279]
+datapoint=  7 | no=  10 | dose-response: [  1.564 248.588] | Gompertz: [281.221 186.217]
+datapoint=  8 | no=  11 | dose-response: [  2.519 415.669] | Gompertz: [252.303 340.082]
+datapoint=  9 | no=  12 | dose-response: [  2.629 385.368] | Gompertz: [228.097 315.715]
+datapoint=  10 | no=  13 | dose-response: [  2.648 336.369] | Gompertz: [202.537 274.521]
+datapoint=  11 | no=  14 | dose-response: [  2.956 510.579] | Gompertz: [261.801 424.833]
+datapoint=  12 | no=  15 | dose-response: [  2.881 484.459] | Gompertz: [254.856 401.495]
+datapoint=  13 | no=  16 | dose-response: [  2.657 420.858] | Gompertz: [244.266 344.816]
+datapoint=  14 | no=  17 | dose-response: [ 1.477 23.084] | Gompertz: [17.266 19.684]
+datapoint=  15 | no=  18 | dose-response: [ 2.025 29.233] | Gompertz: [19.921 24.373]
+datapoint=  16 | no=  19 | dose-response: [  2.696 243.07 ] | Gompertz: [122.543 203.551]
+datapoint=  17 | no=  20 | dose-response: [ 1.8   10.616] | Gompertz: [9.562 8.504]
+datapoint=  18 | no=  21 | dose-response: [ 1.978 22.181] | Gompertz: [17.094 18.287]
+datapoint=  19 | no=  22 | dose-response: [ 3.913 66.923] | Gompertz: [25.469 58.028]
+datapoint=  20 | no=  23 | dose-response: [1.617 5.8  ] | Gompertz: [6.385 4.44 ]
+datapoint=  21 | no=  24 | dose-response: [ 2.483 29.666] | Gompertz: [17.972 24.818]
+datapoint=  22 | no=  25 | dose-response: [ 2.092 23.125] | Gompertz: [17.663 18.865]
+datapoint=  23 | no=  26 | dose-response: [2.595 8.725] | Gompertz: [4.989 7.284]
+datapoint=  24 | no=  27 | dose-response: [1.581 4.132] | Gompertz: [4.833 3.109]
+datapoint=  25 | no=  28 | dose-response: [1.231 6.802] | Gompertz: [12.451  4.102]
+datapoint=  26 | no=  29 | dose-response: [ 2.863 39.476] | Gompertz: [20.655 33.239]
+datapoint=  27 | no=  30 | dose-response: [2.31  4.097] | Gompertz: [2.875 3.284]
+datapoint=  28 | no=  31 | dose-response: [1.553 9.88 ] | Gompertz: [11.432  7.514]
+datapoint=  29 | no=  32 | dose-response: [1.133 4.87 ] | Gompertz: [11.077  2.244]
+datapoint=  30 | no=  33 | dose-response: [1.894 3.156] | Gompertz: [2.757 2.494]
+datapoint=  31 | no=  34 | dose-response: [ 1.484 37.349] | Gompertz: [45.573 28.131]
+datapoint=  32 | no=  35 | dose-response: [  1.586 129.852] | Gompertz: [134.839 103.881]
+datapoint=  33 | no=  36 | dose-response: [  7.072 409.215] | Gompertz: [ 84.53  375.411]
+datapoint=  34 | no=  38 | dose-response: [ 3.35  66.262] | Gompertz: [28.627 56.948]
+datapoint=  35 | no=  39 | dose-response: [  7.173 496.18 ] | Gompertz: [100.815 455.308]
+datapoint=  36 | no=  40 | dose-response: [  8.134 578.59 ] | Gompertz: [103.227 535.945]
+datapoint=  37 | no=  41 | dose-response: [  8.827 704.384] | Gompertz: [116.505 655.625]
+datapoint=  38 | no=  42 | dose-response: [  7.2   803.428] | Gompertz: [161.451 738.288]
+datapoint=  39 | no=  43 | dose-response: [   6.166 1150.94 ] | Gompertz: [ 271.36 1044.05]
+datapoint=  40 | no=  44 | dose-response: [  9.554 385.49 ] | Gompertz: [ 58.555 360.838]
+datapoint=  41 | no=  45 | dose-response: [  6.67  240.344] | Gompertz: [ 52.173 219.565]
+datapoint=  42 | no=  46 | dose-response: [ 4.166 27.98 ] | Gompertz: [ 8.834 24.811]
+datapoint=  43 | no=  47 | dose-response: [ 4.546 21.079] | Gompertz: [ 5.76  18.918]
+datapoint=  44 | no=  48 | dose-response: [ 1.034 31.809] | Gompertz: [27.055 33.616]
+datapoint=  45 | no=  49 | dose-response: [ 1.982 18.417] | Gompertz: [12.179 15.385]
+datapoint=  46 | no=  50 | dose-response: [ 1.71  12.401] | Gompertz: [ 8.186 10.534]
+datapoint=  47 | no=  57 | dose-response: [ 1.736 23.57 ] | Gompertz: [22.659 18.63 ]
+datapoint=  48 | no=  61 | dose-response: [ 3.992 32.944] | Gompertz: [12.824 28.111]
+datapoint=  49 | no=  62 | dose-response: [ 4.362 40.038] | Gompertz: [13.624 34.999]
+datapoint=  50 | no=  64 | dose-response: [ 4.75  36.628] | Gompertz: [12.025 31.906]
+datapoint=  51 | no=  65 | dose-response: [ 5.437 40.456] | Gompertz: [11.208 36.123]
+datapoint=  52 | no=  66 | dose-response: [ 5.56  57.561] | Gompertz: [16.22  50.852]
+datapoint=  53 | no=  67 | dose-response: [ 5.024 51.362] | Gompertz: [16.202 44.744]
+datapoint=  54 | no=  68 | dose-response: [  1.066 151.845] | Gompertz: [436.535  36.527]
+datapoint=  55 | no=  69 | dose-response: [  1.336 465.632] | Gompertz: [715.064 329.328]
+datapoint=  56 | no=  70 | dose-response: [   3.159 1939.044] | Gompertz: [ 896.385 1648.912]
+datapoint=  57 | no=  71 | dose-response: [  5.824 382.183] | Gompertz: [ 97.253 344.07 ]
+datapoint=  58 | no=  72 | dose-response: [  5.015 353.167] | Gompertz: [104.358 313.388]
+datapoint=  59 | no=  73 | dose-response: [  3.68  156.115] | Gompertz: [ 63.005 134.773]
+datapoint=  60 | no=  74 | dose-response: [  5.999 467.316] | Gompertz: [116.162 420.993]
+datapoint=  61 | no=  77 | dose-response: [ 1.933 43.931] | Gompertz: [21.712 37.738]
+datapoint=  62 | no=  78 | dose-response: [ 3.456 18.668] | Gompertz: [ 7.425 16.203]
+datapoint=  63 | no=  79 | dose-response: [ 5.214 14.438] | Gompertz: [ 3.901 12.997]
+datapoint=  64 | no=  80 | dose-response: [ 4.698 14.009] | Gompertz: [ 4.213 12.496]
+datapoint=  65 | no=  81 | dose-response: [3.862 3.324] | Gompertz: [1.211 2.904]
+datapoint=  66 | no=  82 | dose-response: [0.623 0.281] | Gompertz: [1.668 2.725]
+datapoint=  67 | no=  83 | dose-response: [2.3   3.687] | Gompertz: [2.177 3.051]
+datapoint=  68 | no=  84 | dose-response: [0.454 0.287] | Gompertz: [1.843 2.366]
+datapoint=  69 | no=  85 | dose-response: [0.485 0.103] | Gompertz: [1.431 2.321]
+datapoint=  70 | no=  6 | dose-response: [1.795000e+00 1.811942e+03] | Gompertz: [1583.916 1438.881]
+datapoint=  71 | no=  8 | dose-response: [1.017000e+00 2.224313e+03] | Gompertz: [2756.372 1609.991]
+datapoint=  72 | no=  51 | dose-response: [ 1.788 43.122] | Gompertz: [34.137 35.766]
+datapoint=  73 | no=  52 | dose-response: [ 1.707 52.862] | Gompertz: [46.086 43.524]
+datapoint=  74 | no=  53 | dose-response: [ 1.677 52.661] | Gompertz: [54.892 41.936]
+datapoint=  75 | no=  54 | dose-response: [ 2.12  71.439] | Gompertz: [51.501 59.075]
+datapoint=  76 | no=  55 | dose-response: [ 1.571 52.851] | Gompertz: [62.072 40.071]
+datapoint=  77 | no=  56 | dose-response: [ 1.561 35.348] | Gompertz: [38.431 27.953]
+datapoint=  78 | no=  58 | dose-response: [ 2.294 84.412] | Gompertz: [59.582 66.036]
+datapoint=  79 | no=  59 | dose-response: [ 1.555 50.838] | Gompertz: [60.86  38.453]
+datapoint=  80 | no=  63 | dose-response: [ 4.454 50.312] | Gompertz: [14.45  45.117]
+datapoint=  81 | no=  76 | dose-response: [  5.162 318.212] | Gompertz: [ 87.166 285.877]
+saved df_coeff.pkl: (82, 20) | Step-1 model: GBR

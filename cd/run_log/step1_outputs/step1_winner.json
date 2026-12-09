@@ -1,0 +1,1 @@
+{"winner": "GBR", "rule": "MAIN: gap(train-CV)<=0.2, then max CV"}

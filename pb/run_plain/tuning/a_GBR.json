@@ -1,0 +1,18 @@
+{
+ "tag": "a_GBR",
+ "family": "GBR",
+ "best_params": {
+  "loss": "huber",
+  "alpha": 0.5062031435246188,
+  "n_estimators": 258,
+  "learning_rate": 0.19826160442736732,
+  "max_depth": 3,
+  "min_samples_leaf": 18,
+  "subsample": 0.9622108359543563,
+  "max_features": 0.5
+ },
+ "best_value": -0.010220054716710836,
+ "n_trials": 100,
+ "seconds": 164.9,
+ "fingerprint": "e85183afe5f079838b384609dfe40129"
+}

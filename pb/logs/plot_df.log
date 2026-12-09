@@ -1,0 +1,3 @@
+(65, 14)
+E:\Master\code\BC_final1\pb\_run_plot_df.py:74: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()

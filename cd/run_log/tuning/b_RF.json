@@ -1,0 +1,16 @@
+{
+ "tag": "b_RF",
+ "family": "RF",
+ "best_params": {
+  "n_estimators": 680,
+  "max_depth": 12,
+  "min_samples_leaf": 2,
+  "min_samples_split": 5,
+  "max_features": 1.0,
+  "bootstrap": true
+ },
+ "best_value": 0.4270015659793454,
+ "n_trials": 100,
+ "seconds": 394.0,
+ "fingerprint": "119b9d0c470a619db8b4aec902da7b7a"
+}

@@ -1,0 +1,252 @@
+train/test split: 80 / 20 |  Optuna trials per model: 100 |  models: ['XGBR', 'GBR', 'RF'] |  target variant (Step 2/3): plain
+samples: 82 | Step-1 model: GBR
+train: 65  test: 17
+[b_XGBR] Bayesian optimisation (Optuna TPE): 100 trials
+   [b_XGBR] trial 10/100   best CV objective = 0.8372   (15 s)
+   [b_XGBR] trial 20/100   best CV objective = 0.8492   (20 s)
+   [b_XGBR] trial 30/100   best CV objective = 0.8575   (28 s)
+   [b_XGBR] trial 40/100   best CV objective = 0.8616   (37 s)
+   [b_XGBR] trial 50/100   best CV objective = 0.8616   (47 s)
+   [b_XGBR] trial 60/100   best CV objective = 0.8616   (56 s)
+   [b_XGBR] trial 70/100   best CV objective = 0.8616   (65 s)
+   [b_XGBR] trial 80/100   best CV objective = 0.8616   (74 s)
+   [b_XGBR] trial 90/100   best CV objective = 0.8616   (83 s)
+   [b_XGBR] trial 100/100   best CV objective = 0.8631   (92 s)
+[b_XGBR] best CV objective = 0.8631   params = {'n_estimators': 993, 'learning_rate': 0.04199266962410067, 'max_depth': 6, 'min_child_weight': 3, 'subsample': 0.7006253039742688, 'colsample_bytree': 0.8115909471254977, 'reg_alpha': 3.191398597056801, 'reg_lambda': 8.065801437880165}
+--- XGBR  (b)
+train: R2 score for predicting b =  0.993
+test : R2 score for predicting b =  0.236
+CV   : R2 score for predicting b =  0.834   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.188 |  gap train-CV = 0.159
+[b_GBR] Bayesian optimisation (Optuna TPE): 100 trials
+   [b_GBR] trial 10/100   best CV objective = 0.7334   (10 s)
+   [b_GBR] trial 20/100   best CV objective = 0.8411   (16 s)
+   [b_GBR] trial 30/100   best CV objective = 0.8411   (21 s)
+   [b_GBR] trial 40/100   best CV objective = 0.8411   (27 s)
+   [b_GBR] trial 50/100   best CV objective = 0.8411   (33 s)
+   [b_GBR] trial 60/100   best CV objective = 0.8468   (38 s)
+   [b_GBR] trial 70/100   best CV objective = 0.8468   (43 s)
+   [b_GBR] trial 80/100   best CV objective = 0.8601   (48 s)
+   [b_GBR] trial 90/100   best CV objective = 0.8601   (52 s)
+   [b_GBR] trial 100/100   best CV objective = 0.8601   (57 s)
+[b_GBR] best CV objective = 0.8601   params = {'loss': 'squared_error', 'n_estimators': 123, 'learning_rate': 0.16178107258690633, 'max_depth': 2, 'min_samples_leaf': 5, 'subsample': 0.8235913564740247, 'max_features': None}
+--- GBR  (b)
+train: R2 score for predicting b =  0.984
+test : R2 score for predicting b =  0.271
+CV   : R2 score for predicting b =  0.82   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = -0.079 |  gap train-CV = 0.164
+[b_RF] Bayesian optimisation (Optuna TPE): 100 trials
+   [b_RF] trial 10/100   best CV objective = 0.7577   (26 s)
+   [b_RF] trial 20/100   best CV objective = 0.7577   (56 s)
+   [b_RF] trial 30/100   best CV objective = 0.7577   (84 s)
+   [b_RF] trial 40/100   best CV objective = 0.7599   (123 s)
+   [b_RF] trial 50/100   best CV objective = 0.7637   (149 s)
+   [b_RF] trial 60/100   best CV objective = 0.7702   (170 s)
+   [b_RF] trial 70/100   best CV objective = 0.7815   (186 s)
+   [b_RF] trial 80/100   best CV objective = 0.7815   (206 s)
+   [b_RF] trial 90/100   best CV objective = 0.7815   (223 s)
+   [b_RF] trial 100/100   best CV objective = 0.7815   (244 s)
+[b_RF] best CV objective = 0.7815   params = {'n_estimators': 276, 'max_depth': 4, 'min_samples_leaf': 1, 'min_samples_split': 4, 'max_features': 0.7, 'bootstrap': True}
+--- RF  (b)
+train: R2 score for predicting b =  0.952
+test : R2 score for predicting b =  0.377
+CV   : R2 score for predicting b =  0.746   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.479 |  gap train-CV = 0.206
+      r2_train  r2_test  r2_cv  gap_train_cv  r2_cv5_classic  mae_train  mae_test   mae_cv
+XGBR     0.993    0.236  0.834         0.159           0.188     12.986   141.110  108.253
+GBR      0.984    0.271  0.820         0.164          -0.079     37.011   154.977  116.895
+RF       0.952    0.377  0.746         0.206           0.479     60.098   121.545  127.205
+Model chosen by the selection rule for b: XGBR
+train: 65  test: 17
+[a_XGBR] Bayesian optimisation (Optuna TPE): 100 trials
+   [a_XGBR] trial 10/100   best CV objective = 0.6989   (2 s)
+   [a_XGBR] trial 20/100   best CV objective = 0.7005   (7 s)
+   [a_XGBR] trial 30/100   best CV objective = 0.7040   (13 s)
+   [a_XGBR] trial 40/100   best CV objective = 0.7040   (19 s)
+   [a_XGBR] trial 50/100   best CV objective = 0.7040   (26 s)
+   [a_XGBR] trial 60/100   best CV objective = 0.7040   (34 s)
+   [a_XGBR] trial 70/100   best CV objective = 0.7040   (41 s)
+   [a_XGBR] trial 80/100   best CV objective = 0.7040   (48 s)
+   [a_XGBR] trial 90/100   best CV objective = 0.7040   (55 s)
+   [a_XGBR] trial 100/100   best CV objective = 0.7040   (62 s)
+[a_XGBR] best CV objective = 0.7040   params = {'n_estimators': 1075, 'learning_rate': 0.15485910958650526, 'max_depth': 7, 'min_child_weight': 3, 'subsample': 0.5764775602609459, 'colsample_bytree': 0.6886219233983606, 'reg_alpha': 0.6663635307069827, 'reg_lambda': 10.720528374920809}
+--- XGBR  (a)
+train: R2 score for predicting a =  0.981
+test : R2 score for predicting a =  0.36
+CV   : R2 score for predicting a =  0.656   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.664 |  gap train-CV = 0.325
+[a_GBR] Bayesian optimisation (Optuna TPE): 100 trials
+   [a_GBR] trial 10/100   best CV objective = 0.6822   (9 s)
+   [a_GBR] trial 20/100   best CV objective = 0.6828   (16 s)
+   [a_GBR] trial 30/100   best CV objective = 0.7120   (23 s)
+   [a_GBR] trial 40/100   best CV objective = 0.7120   (30 s)
+   [a_GBR] trial 50/100   best CV objective = 0.7120   (38 s)
+   [a_GBR] trial 60/100   best CV objective = 0.7120   (43 s)
+   [a_GBR] trial 70/100   best CV objective = 0.7120   (48 s)
+   [a_GBR] trial 80/100   best CV objective = 0.7120   (53 s)
+   [a_GBR] trial 90/100   best CV objective = 0.7190   (60 s)
+   [a_GBR] trial 100/100   best CV objective = 0.7190   (66 s)
+[a_GBR] best CV objective = 0.7190   params = {'loss': 'squared_error', 'n_estimators': 179, 'learning_rate': 0.03706412702415947, 'max_depth': 5, 'min_samples_leaf': 3, 'subsample': 0.9106308973051025, 'max_features': None}
+--- GBR  (a)
+train: R2 score for predicting a =  0.978
+test : R2 score for predicting a =  0.15
+CV   : R2 score for predicting a =  0.617   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.589 |  gap train-CV = 0.36
+[a_RF] Bayesian optimisation (Optuna TPE): 100 trials
+   [a_RF] trial 10/100   best CV objective = 0.6074   (26 s)
+   [a_RF] trial 20/100   best CV objective = 0.6350   (55 s)
+   [a_RF] trial 30/100   best CV objective = 0.6646   (86 s)
+   [a_RF] trial 40/100   best CV objective = 0.6646   (109 s)
+   [a_RF] trial 50/100   best CV objective = 0.6646   (142 s)
+   [a_RF] trial 60/100   best CV objective = 0.6646   (171 s)
+   [a_RF] trial 70/100   best CV objective = 0.6681   (200 s)
+   [a_RF] trial 80/100   best CV objective = 0.6821   (236 s)
+   [a_RF] trial 90/100   best CV objective = 0.6821   (280 s)
+   [a_RF] trial 100/100   best CV objective = 0.6821   (319 s)
+[a_RF] best CV objective = 0.6821   params = {'n_estimators': 922, 'max_depth': None, 'min_samples_leaf': 2, 'min_samples_split': 6, 'max_features': 0.7, 'bootstrap': False}
+--- RF  (a)
+train: R2 score for predicting a =  0.91
+test : R2 score for predicting a =  0.468
+CV   : R2 score for predicting a =  0.617   (pooled out-of-fold, repeated 5-fold)
+       classic cv5 (mean of 5 fold-R2, only for comparison) = 0.576 |  gap train-CV = 0.292
+      r2_train  r2_test  r2_cv  gap_train_cv  r2_cv5_classic  mae_train  mae_test  mae_cv
+XGBR     0.981    0.360  0.656         0.325           0.664      0.119     0.963   0.864
+GBR      0.978    0.150  0.617         0.360           0.589      0.159     1.133   0.879
+RF       0.910    0.468  0.617         0.292           0.576      0.413     0.907   0.878
+Model chosen by the selection rule for a: RF
+best model of every stage: {'T': 'XGBR', 'K': 'XGBR', 'b': 'XGBR', 'a': 'RF'}
+R2 of every parameter in every chain (K and a use the PREDICTED T and b unless written otherwise):
+chain           parameter model  R2_train  R2_test  MAE_test
+ XGBR                   T  XGBR     0.998    0.242   110.194
+ XGBR                   K  XGBR     0.802    0.829    55.443
+ XGBR                   b  XGBR     0.993    0.236   141.110
+ XGBR                   a  XGBR     0.974    0.316     0.956
+ XGBR K (true T as input)  XGBR     0.802    0.922    39.672
+ XGBR a (true b as input)  XGBR     0.981    0.360     0.963
+  GBR                   T   GBR     0.972    0.260   123.662
+  GBR                   K   GBR     0.813    0.798    61.484
+  GBR                   b   GBR     0.984    0.271   154.977
+  GBR                   a   GBR     0.958    0.158     1.127
+  GBR K (true T as input)   GBR     0.819    0.888    47.724
+  GBR a (true b as input)   GBR     0.978    0.150     1.133
+   RF                   T    RF     0.986    0.220   106.547
+   RF                   K    RF     0.794    0.838    52.704
+   RF                   b    RF     0.952    0.377   121.545
+   RF                   a    RF     0.892    0.318     1.013
+   RF K (true T as input)    RF     0.799    0.923    37.975
+   RF a (true b as input)    RF     0.910    0.468     0.907
+ BEST                   T  XGBR     0.998    0.242   110.194
+ BEST                   K  XGBR     0.802    0.829    55.443
+ BEST                   b  XGBR     0.993    0.236   141.110
+ BEST                   a    RF     0.908    0.384     0.977
+ BEST K (true T as input)  XGBR     0.802    0.922    39.672
+ BEST a (true b as input)    RF     0.910    0.468     0.907
+
+Curves rebuilt from the predicted parameters (median R2):
+             R2_Gompertz_pred_vs_true  R2_DoseResponse_pred_vs_true  R2_Gompertz_pred_vs_measured  R2_DoseResponse_pred_vs_measured
+chain split                                                                                                                        
+BEST  test                      0.578                         0.676                         0.456                             0.630
+      train                     0.988                         0.990                         0.934                             0.943
+GBR   test                      0.121                        -1.133                         0.098                            -0.812
+      train                     0.636                         0.771                         0.614                             0.800
+RF    test                      0.695                         0.420                         0.666                             0.405
+      train                     0.864                         0.614                         0.832                             0.592
+XGBR  test                      0.578                         0.545                         0.456                             0.536
+      train                     0.988                         0.994                         0.934                             0.949
+
+Share of test curves in each accuracy class (%), R2 pred vs true curve:
+Gompertz
+           BEST   GBR    RF  XGBR
+Low        52.9  70.6  41.2  52.9
+Medium     17.6  17.6  23.5  17.6
+High        5.9   5.9   5.9   5.9
+Very High  23.5   5.9  29.4  23.5
+Dose-Response
+           BEST   GBR    RF  XGBR
+Low        47.1  64.7  58.8  52.9
+Medium     17.6  17.6  11.8  11.8
+High       17.6   5.9   5.9  23.5
+Very High  17.6  11.8  23.5  11.8
+                                           criterion stage chosen  r2_train  r2_test  r2_cv  r2_cv5_classic  gap_train_cv  mae_test
+               MAIN: gap(train-CV)<=0.2, then max CV     C    GBR     0.903    0.493  0.593           0.738         0.310   520.287
+                     gap(train-CV)<=0.1, then max CV     C    GBR     0.903    0.493  0.593           0.738         0.310   520.287
+                     gap(train-CV)<=0.3, then max CV     C    GBR     0.903    0.493  0.593           0.738         0.310   520.287
+                                max CV (no gap rule)     C    GBR     0.903    0.493  0.593           0.738         0.310   520.287
+                                   min gap(train-CV)     C    GBR     0.903    0.493  0.593           0.738         0.310   520.287
+           max classic cv5 (as in the old notebooks)     C    GBR     0.903    0.493  0.593           0.738         0.310   520.287
+                                 max CV on log scale     C    GBR     0.903    0.493  0.593           0.738         0.310   520.287
+                                          min CV MAE     C    GBR     0.903    0.493  0.593           0.738         0.310   520.287
+                      max min(test, CV)  [uses test]     C     RF     0.852    0.526  0.521           0.631         0.331   549.420
+min of max(gap train-test, gap train-CV) [uses test]     C     RF     0.852    0.526  0.521           0.631         0.331   549.420
+            max test  [NOT valid: selection on test]     C     RF     0.852    0.526  0.521           0.631         0.331   549.420
+               MAIN: gap(train-CV)<=0.2, then max CV     T   XGBR     0.998    0.242  0.829          -0.016         0.169   110.194
+               MAIN: gap(train-CV)<=0.2, then max CV     K   XGBR     0.802    0.922  0.526           0.450         0.275    39.672
+                     gap(train-CV)<=0.1, then max CV     T    GBR     0.972    0.260  0.822          -0.275         0.150   123.662
+                     gap(train-CV)<=0.1, then max CV     K   XGBR     0.802    0.922  0.526           0.450         0.275    39.672
+                     gap(train-CV)<=0.3, then max CV     T   XGBR     0.998    0.242  0.829          -0.016         0.169   110.194
+                     gap(train-CV)<=0.3, then max CV     K   XGBR     0.802    0.922  0.526           0.450         0.275    39.672
+                                max CV (no gap rule)     T   XGBR     0.998    0.242  0.829          -0.016         0.169   110.194
+                                max CV (no gap rule)     K   XGBR     0.802    0.922  0.526           0.450         0.275    39.672
+                                   min gap(train-CV)     T    GBR     0.972    0.260  0.822          -0.275         0.150   123.662
+                                   min gap(train-CV)     K   XGBR     0.802    0.922  0.526           0.450         0.275    39.672
+           max classic cv5 (as in the old notebooks)     T     RF     0.986    0.220  0.794           0.231         0.192   106.547
+           max classic cv5 (as in the old notebooks)     K     RF     0.799    0.923  0.514           0.475         0.284    37.975
+                                 max CV on log scale     T   XGBR     0.998    0.242  0.829          -0.016         0.169   110.194
+                                 max CV on log scale     K   XGBR     0.802    0.922  0.526           0.450         0.275    39.672
+                                          min CV MAE     T   XGBR     0.998    0.242  0.829          -0.016         0.169   110.194
+                                          min CV MAE     K   XGBR     0.802    0.922  0.526           0.450         0.275    39.672
+                      max min(test, CV)  [uses test]     T    GBR     0.972    0.260  0.822          -0.275         0.150   123.662
+                      max min(test, CV)  [uses test]     K   XGBR     0.802    0.922  0.526           0.450         0.275    39.672
+min of max(gap train-test, gap train-CV) [uses test]     T    GBR     0.972    0.260  0.822          -0.275         0.150   123.662
+min of max(gap train-test, gap train-CV) [uses test]     K   XGBR     0.802    0.922  0.526           0.450         0.275    39.672
+            max test  [NOT valid: selection on test]     T    GBR     0.972    0.260  0.822          -0.275         0.150   123.662
+            max test  [NOT valid: selection on test]     K     RF     0.799    0.923  0.514           0.475         0.284    37.975
+               MAIN: gap(train-CV)<=0.2, then max CV     b   XGBR     0.993    0.236  0.834           0.188         0.159   141.110
+               MAIN: gap(train-CV)<=0.2, then max CV     a     RF     0.910    0.468  0.617           0.576         0.292     0.907
+                     gap(train-CV)<=0.1, then max CV     b   XGBR     0.993    0.236  0.834           0.188         0.159   141.110
+                     gap(train-CV)<=0.1, then max CV     a     RF     0.910    0.468  0.617           0.576         0.292     0.907
+                     gap(train-CV)<=0.3, then max CV     b   XGBR     0.993    0.236  0.834           0.188         0.159   141.110
+                     gap(train-CV)<=0.3, then max CV     a     RF     0.910    0.468  0.617           0.576         0.292     0.907
+                                max CV (no gap rule)     b   XGBR     0.993    0.236  0.834           0.188         0.159   141.110
+                                max CV (no gap rule)     a   XGBR     0.981    0.360  0.656           0.664         0.325     0.963
+                                   min gap(train-CV)     b   XGBR     0.993    0.236  0.834           0.188         0.159   141.110
+                                   min gap(train-CV)     a     RF     0.910    0.468  0.617           0.576         0.292     0.907
+           max classic cv5 (as in the old notebooks)     b     RF     0.952    0.377  0.746           0.479         0.206   121.545
+           max classic cv5 (as in the old notebooks)     a   XGBR     0.981    0.360  0.656           0.664         0.325     0.963
+                                 max CV on log scale     b   XGBR     0.993    0.236  0.834           0.188         0.159   141.110
+                                 max CV on log scale     a   XGBR     0.981    0.360  0.656           0.664         0.325     0.963
+                                          min CV MAE     b   XGBR     0.993    0.236  0.834           0.188         0.159   141.110
+                                          min CV MAE     a   XGBR     0.981    0.360  0.656           0.664         0.325     0.963
+                      max min(test, CV)  [uses test]     b     RF     0.952    0.377  0.746           0.479         0.206   121.545
+                      max min(test, CV)  [uses test]     a     RF     0.910    0.468  0.617           0.576         0.292     0.907
+min of max(gap train-test, gap train-CV) [uses test]     b     RF     0.952    0.377  0.746           0.479         0.206   121.545
+min of max(gap train-test, gap train-CV) [uses test]     a     RF     0.910    0.468  0.617           0.576         0.292     0.907
+            max test  [NOT valid: selection on test]     b     RF     0.952    0.377  0.746           0.479         0.206   121.545
+            max test  [NOT valid: selection on test]     a     RF     0.910    0.468  0.617           0.576         0.292     0.907
+
+                                                                      0                                1                                2                     3                  4                                          5                    6           7                               8                                                     9                                         10
+criterion                          MAIN: gap(train-CV)<=0.2, then max CV  gap(train-CV)<=0.1, then max CV  gap(train-CV)<=0.3, then max CV  max CV (no gap rule)  min gap(train-CV)  max classic cv5 (as in the old notebooks)  max CV on log scale  min CV MAE  max min(test, CV)  [uses test]  min of max(gap train-test, gap train-CV) [uses test]  max test  [NOT valid: selection on test]
+model_T                                                             XGBR                              GBR                             XGBR                  XGBR                GBR                                         RF                 XGBR        XGBR                             GBR                                                   GBR                                       GBR
+model_K                                                             XGBR                             XGBR                             XGBR                  XGBR               XGBR                                         RF                 XGBR        XGBR                            XGBR                                                  XGBR                                        RF
+model_b                                                             XGBR                             XGBR                             XGBR                  XGBR               XGBR                                         RF                 XGBR        XGBR                              RF                                                    RF                                        RF
+model_a                                                               RF                               RF                               RF                  XGBR                 RF                                       XGBR                 XGBR        XGBR                              RF                                                    RF                                        RF
+R2_test_T                                                          0.242                             0.26                            0.242                 0.242               0.26                                       0.22                0.242       0.242                            0.26                                                  0.26                                      0.26
+R2_cv_T                                                            0.829                            0.822                            0.829                 0.829              0.822                                      0.794                0.829       0.829                           0.822                                                 0.822                                     0.822
+R2_train_T                                                         0.998                            0.972                            0.998                 0.998              0.972                                      0.986                0.998       0.998                           0.972                                                 0.972                                     0.972
+R2_test_T_in_chain                                                 0.242                             0.26                            0.242                 0.242               0.26                                       0.22                0.242       0.242                            0.26                                                  0.26                                      0.26
+R2_test_K                                                          0.922                            0.922                            0.922                 0.922              0.922                                      0.923                0.922       0.922                           0.922                                                 0.922                                     0.923
+R2_cv_K                                                            0.526                            0.526                            0.526                 0.526              0.526                                      0.514                0.526       0.526                           0.526                                                 0.526                                     0.514
+R2_train_K                                                         0.802                            0.802                            0.802                 0.802              0.802                                      0.799                0.802       0.802                           0.802                                                 0.802                                     0.799
+R2_test_K_in_chain                                                 0.829                            0.848                            0.829                 0.829              0.848                                      0.838                0.829       0.829                           0.848                                                 0.848                                     0.857
+R2_test_b                                                          0.236                            0.236                            0.236                 0.236              0.236                                      0.377                0.236       0.236                           0.377                                                 0.377                                     0.377
+R2_cv_b                                                            0.834                            0.834                            0.834                 0.834              0.834                                      0.746                0.834       0.834                           0.746                                                 0.746                                     0.746
+R2_train_b                                                         0.993                            0.993                            0.993                 0.993              0.993                                      0.952                0.993       0.993                           0.952                                                 0.952                                     0.952
+R2_test_b_in_chain                                                 0.236                            0.236                            0.236                 0.236              0.236                                      0.377                0.236       0.236                           0.377                                                 0.377                                     0.377
+R2_test_a                                                          0.468                            0.468                            0.468                  0.36              0.468                                       0.36                 0.36        0.36                           0.468                                                 0.468                                     0.468
+R2_cv_a                                                            0.617                            0.617                            0.617                 0.656              0.617                                      0.656                0.656       0.656                           0.617                                                 0.617                                     0.617
+R2_train_a                                                          0.91                             0.91                             0.91                 0.981               0.91                                      0.981                0.981       0.981                            0.91                                                  0.91                                      0.91
+R2_test_a_in_chain                                                 0.384                            0.384                            0.384                 0.316              0.384                                      0.232                0.316       0.316                           0.318                                                 0.318                                     0.318
+median_curve_R2_Gompertz_test                                      0.578                            0.099                            0.578                 0.578              0.099                                      0.695                0.578       0.578                           0.099                                                 0.099                                      0.12
+median_curve_R2_DoseResponse_test                                  0.676                            0.676                            0.676                 0.545              0.676                                      0.419                0.545       0.545                            0.42                                                  0.42                                      0.42
+pct_High_or_VeryHigh_Gompertz                                       29.4                             23.6                             29.4                  29.4               23.6                                       35.3                 29.4        29.4                            23.6                                                  23.6                                      11.8
+pct_High_or_VeryHigh_DoseResponse                                   35.2                             35.2                             35.2                  35.3               35.2                                       29.4                 35.3        35.3                            29.4                                                  29.4                                      29.4

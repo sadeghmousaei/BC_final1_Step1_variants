@@ -1,0 +1,20 @@
+E:\Master\code\BC_final1\curve_metrics.py:27: RuntimeWarning: overflow encountered in exp
+  def G(t, K, T): return np.exp(-np.exp((T - t) / K))
+E:\Master\code\BC_final1\curve_metrics.py:27: RuntimeWarning: overflow encountered in exp
+  def G(t, K, T): return np.exp(-np.exp((T - t) / K))
+E:\Master\code\BC_final1\curve_metrics.py:27: RuntimeWarning: overflow encountered in exp
+  def G(t, K, T): return np.exp(-np.exp((T - t) / K))
+E:\Master\code\BC_final1\curve_metrics.py:27: RuntimeWarning: overflow encountered in exp
+  def G(t, K, T): return np.exp(-np.exp((T - t) / K))
+E:\Master\code\BC_final1\curve_metrics.py:27: RuntimeWarning: overflow encountered in exp
+  def G(t, K, T): return np.exp(-np.exp((T - t) / K))
+E:\Master\code\BC_final1\curve_metrics.py:27: RuntimeWarning: overflow encountered in exp
+  def G(t, K, T): return np.exp(-np.exp((T - t) / K))
+E:\Master\code\BC_final1\curve_metrics.py:27: RuntimeWarning: overflow encountered in exp
+  def G(t, K, T): return np.exp(-np.exp((T - t) / K))
+E:\Master\code\BC_final1\curve_metrics.py:27: RuntimeWarning: overflow encountered in exp
+  def G(t, K, T): return np.exp(-np.exp((T - t) / K))
+  [row-alignment check] median |T0(raw curve) - T(fit)| / T = 0.029 (OK)
+curve metrics written in E:\Master\code\BC_final1\pb\run_log
+  [row-alignment check] median |T0(raw curve) - T(fit)| / T = 0.029 (OK)
+curve metrics written in E:\Master\code\BC_final1\pb\run_plain
